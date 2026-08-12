@@ -54,20 +54,31 @@ export const SubmitLink: React.FC = () => {
     <>
       <section id="submit-link" className="mx-auto max-w-[1600px] scroll-mt-24 px-5 py-8 sm:px-8 md:px-12">
         <div className="relative overflow-hidden rounded-2xl border border-[#f97316]/20 shadow-xl shadow-black/20">
-          <img
-            src="/koinayalinkform.png"
-            alt="Submit a new link"
-            className="w-full"
-          />
+          <picture>
+            <source media="(max-width: 639px)" srcSet="/koinayalinkformmobile.png" />
+            <img
+              src="/koinayalinkform.png"
+              alt="Submit a new link"
+              className="w-full"
+            />
+          </picture>
           <button
             type="button"
             onClick={() => setIsOpen(true)}
-            className="absolute left-1/2 top-[69%] inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-lg bg-[#fbb400] px-4 py-2 text-[10px] font-black text-[#251706] shadow-lg shadow-black/40 transition hover:-translate-y-[55%] hover:bg-[#ffd04a] sm:px-7 sm:py-3 sm:text-sm"
+            className="absolute left-1/2 top-[69%] hidden -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-lg bg-[#fbb400] px-7 py-3 text-sm font-black text-[#251706] shadow-lg shadow-black/40 transition hover:-translate-y-[55%] hover:bg-[#ffd04a] sm:inline-flex"
           >
             <Link2 size={15} className="stroke-[3]" />
             SUBMIT LINK
           </button>
         </div>
+        <button
+          type="button"
+          onClick={() => setIsOpen(true)}
+          className="mx-auto mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#fbb400] px-5 py-3.5 text-sm font-black text-[#251706] shadow-lg shadow-black/30 transition hover:bg-[#ffd04a] sm:hidden"
+        >
+          <Link2 size={16} className="stroke-[3]" />
+          SUBMIT LINK
+        </button>
       </section>
 
       {isOpen && (
