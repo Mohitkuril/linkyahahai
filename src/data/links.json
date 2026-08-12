@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tapri-chai",
+    "name": "Tapri Chai",
+    "image": "/taprifm.jpeg",
+    "url": "https://taprichai.merakida.com/"
+  },
+  {
+    "id": "deluxe-bus",
+    "name": "Deluxe Bus",
+    "image": "/deluxebus.jpeg",
+    "url": "https://www.deluxebus.tech/"
+  },
+  {
+    "id": "90s-nostalgia",
+    "name": "90s Nostalgia",
+    "image": "/90snostalgia.jpeg",
+    "url": "https://90s-nostalgiaindia.netlify.app/rain"
+  },
+  {
+    "id": "majdoor",
+    "name": "Majdoor",
+    "image": "/majdoor.jpeg",
+    "url": "https://majdooor.vercel.app/"
+  },
+  {
+    "id": "bhojpuriya",
+    "name": "Bhojpuriya",
+    "image": "/bhojpuri.jpeg",
+    "url": "https://bhojpuriya.pages.dev/"
+  },
+  {
+    "id": "horn-ok-please",
+    "name": "Horn OK Please",
+    "image": "/truck.jpeg",
+    "url": "https://hornokplease.xyz/"
+  },
+  {
+    "id": "bus-driver",
+    "name": "Bus Driver",
+    "image": "/busdriver.jpeg",
+    "url": "https://busdriver.wtf/"
+  },
+  {
+    "id": "saloon",
+    "name": "Saloon",
+    "image": "/saloon.jpeg",
+    "url": "https://saloon.wtf/"
+  }
+]

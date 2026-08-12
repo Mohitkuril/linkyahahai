@@ -1,56 +1,118 @@
-import React from 'react';
-import { Send } from 'lucide-react';
+import React, { useState } from 'react';
+import { Link2, Send, X } from 'lucide-react';
 
 export const SubmitLink: React.FC = () => {
+  const [isOpen, setIsOpen] = useState(false);
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState('');
+
+  const closeModal = () => {
+    setIsOpen(false);
+    setIsSubmitted(false);
+    setError('');
+  };
+
+  const submitLink = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setError('');
+    setIsSubmitting(true);
+
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    const payload = {
+      ...Object.fromEntries(formData),
+      access_key: '27f4ba34-b6c7-49e3-8e81-380a16608aac',
+      subject: 'New LinkYahaHai channel submission',
+    };
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify(payload),
+      });
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        form.reset();
+        setIsSubmitted(true);
+      } else {
+        setError(result.message || 'Could not submit your link. Please try again.');
+      }
+    } catch {
+      setError('Could not submit your link. Please check your connection and try again.');
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
   return (
-    <section className="py-8 px-6 md:px-12 max-w-7xl mx-auto">
-      <div className="bg-gradient-to-r from-[#501c10] via-[#2c0e0b] to-[#1a120e] border border-[#f97316]/20 rounded-2xl p-6 md:p-10 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden group">
-        
-        {/* Decorative elements */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_120%,rgba(249,115,22,0.1),transparent)]"></div>
-
-        {/* Left Side: Avatar/Illustration and text */}
-        <div className="flex flex-col md:flex-row items-center gap-6 relative z-10 text-center md:text-left">
-          {/* Illustrated man avatar placeholder */}
-          <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#1c1815] border-2 border-[#f59e0b] flex items-center justify-center shrink-0 overflow-hidden relative shadow-inner">
-            <span className="text-4xl">😎</span>
-            <div className="absolute bottom-0 inset-x-0 bg-[#f59e0b]/20 text-[10px] text-center text-[#f59e0b] font-bold py-0.5 uppercase">
-              Admin
-            </div>
-          </div>
-          
-          <div>
-            <h2 className="text-2xl md:text-3xl font-black text-white leading-tight">
-              Koi Naya Link Hai?
-            </h2>
-            <p className="text-gray-300 text-sm md:text-base mt-1">
-              Submit karo, sabke kaam aayega!
-            </p>
-          </div>
-        </div>
-
-        {/* Center: Submit Button */}
-        <div className="relative z-10 shrink-0">
-          <button className="flex items-center gap-2 px-8 py-3.5 bg-[#f59e0b] hover:bg-[#d97706] text-[#12100e] font-extrabold rounded-lg shadow-lg hover:shadow-[#f59e0b]/20 transition-all duration-300 transform hover:-translate-y-0.5 text-sm md:text-base cursor-pointer">
-            <Send size={18} className="stroke-[2.5]" />
+    <>
+      <section id="submit-link" className="mx-auto max-w-[1600px] scroll-mt-24 px-5 py-8 sm:px-8 md:px-12">
+        <div className="relative overflow-hidden rounded-2xl border border-[#f97316]/20 shadow-xl shadow-black/20">
+          <img
+            src="/koinayalinkform.png"
+            alt="Submit a new link"
+            className="w-full"
+          />
+          <button
+            type="button"
+            onClick={() => setIsOpen(true)}
+            className="absolute left-1/2 top-[69%] inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-lg bg-[#fbb400] px-4 py-2 text-[10px] font-black text-[#251706] shadow-lg shadow-black/40 transition hover:-translate-y-[55%] hover:bg-[#ffd04a] sm:px-7 sm:py-3 sm:text-sm"
+          >
+            <Link2 size={15} className="stroke-[3]" />
             SUBMIT LINK
           </button>
         </div>
+      </section>
 
-        {/* Right Side: Vintage sign board */}
-        <div className="relative z-10 shrink-0 transform md:rotate-2 hover:rotate-0 transition-transform duration-300">
-          <div className="bg-[#12100e] border-2 border-[#e13a1a] px-5 py-3 rounded-lg shadow-lg text-center min-w-[200px]">
-            <span className="text-[10px] uppercase tracking-widest text-gray-500 font-extrabold block mb-1">OFFICIAL MOTTO</span>
-            <span className="text-sm font-black text-white tracking-wide block uppercase">
-              JUGAAD HI HAMARA
-            </span>
-            <span className="text-sm font-black text-[#e13a1a] tracking-wide block uppercase">
-              BRAND HAI
-            </span>
+      {isOpen && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 p-5 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="submit-link-title">
+          <div className="relative w-full max-w-md rounded-2xl border border-[#f59e0b]/30 bg-[#18100d] p-6 shadow-2xl shadow-black/60 sm:p-8">
+            <button
+              type="button"
+              onClick={closeModal}
+              aria-label="Close submission form"
+              className="absolute right-4 top-4 rounded-lg p-2 text-gray-400 transition hover:bg-white/10 hover:text-white"
+            >
+              <X size={20} />
+            </button>
+
+            {isSubmitted ? (
+              <div className="py-8 text-center">
+                <div className="mb-4 text-4xl">✨</div>
+                <h2 id="submit-link-title" className="text-2xl font-black text-[#fbb400]">Link submitted!</h2>
+                <p className="mt-2 text-sm text-gray-300">Thanks bhai — we’ll check it and add it soon.</p>
+                <button type="button" onClick={closeModal} className="mt-6 rounded-lg bg-[#fbb400] px-5 py-2.5 text-sm font-black text-[#251706] hover:bg-[#ffd04a]">Done</button>
+              </div>
+            ) : (
+              <form onSubmit={submitLink}>
+                <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-[#f59e0b]">Share a good one</p>
+                <h2 id="submit-link-title" className="text-2xl font-black text-white">Submit your channel link</h2>
+                <p className="mt-2 text-sm text-gray-400">Drop the details and we’ll review it for the directory.</p>
+
+                <label className="mt-6 block text-sm font-bold text-gray-200" htmlFor="channel-name">Name of channel</label>
+                <input id="channel-name" name="channelName" required placeholder="e.g. Raju Mistri" className="mt-2 w-full rounded-lg border border-white/10 bg-black/25 px-4 py-3 text-sm text-white placeholder:text-gray-500 outline-none transition focus:border-[#f59e0b]" />
+
+                <label className="mt-5 block text-sm font-bold text-gray-200" htmlFor="channel-link">Channel link</label>
+                <input id="channel-link" name="channelLink" type="url" required placeholder="https://..." className="mt-2 w-full rounded-lg border border-white/10 bg-black/25 px-4 py-3 text-sm text-white placeholder:text-gray-500 outline-none transition focus:border-[#f59e0b]" />
+                <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
+
+                {error && <p role="alert" className="mt-4 text-sm font-medium text-red-400">{error}</p>}
+
+                <button type="submit" disabled={isSubmitting} className="mt-7 flex w-full items-center justify-center gap-2 rounded-lg bg-[#fbb400] px-5 py-3.5 text-sm font-black text-[#251706] shadow-lg shadow-black/30 transition hover:bg-[#ffd04a] disabled:cursor-not-allowed disabled:opacity-70">
+                  <Send size={17} className="stroke-[2.5]" />
+                  {isSubmitting ? 'SUBMITTING...' : 'SUBMIT LINK'}
+                </button>
+              </form>
+            )}
           </div>
         </div>
-
-      </div>
-    </section>
+      )}
+    </>
   );
 };
