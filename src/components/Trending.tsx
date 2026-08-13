@@ -4,7 +4,7 @@ import links from '../data/links.json';
 import { LinkCard } from './LinkCard';
 
 export const Trending: React.FC = () => {
-  const featuredLinks = links.slice(0, 5);
+  const featuredLinks = links.slice(0, 10);
 
   return (
     <section id="trending" className="mx-auto max-w-[1600px] scroll-mt-24 px-5 py-16 sm:px-8 md:px-12">

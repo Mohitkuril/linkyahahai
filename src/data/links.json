@@ -1,50 +1,93 @@
 [
   {
-    "id": "tapri-chai",
-    "name": "Tapri Chai",
-    "image": "/taprifm.jpeg",
-    "url": "https://taprichai.merakida.com/"
+    "id": "2009-vibes",
+    "name": "2009 Vibes",
+    "image": "/2009-vibes.jpeg",
+    "url": "https://nostalgia-song-amber.vercel.app/2009-vibes"
   },
   {
-    "id": "deluxe-bus",
-    "name": "Deluxe Bus",
-    "image": "/deluxebus.jpeg",
-    "url": "https://www.deluxebus.tech/"
+    "id": "apna-dhaba",
+    "name": "Apna Dhaba",
+    "image": "/apna-dhabha.jpeg",
+    "url": "https://apnadhaba.com/"
   },
   {
-    "id": "90s-nostalgia",
-    "name": "90s Nostalgia",
-    "image": "/90snostalgia.jpeg",
-    "url": "https://90s-nostalgiaindia.netlify.app/rain"
+    "id": "chai-wala",
+    "name": "Chaiwala",
+    "image": "/chai-wala.jpeg",
+    "url": "https://chaiwala.live/"
   },
   {
-    "id": "majdoor",
-    "name": "Majdoor",
-    "image": "/majdoor.jpeg",
+    "id": "pan-wala",
+    "name": "Pan Wala",
+    "image": "/mahi-panwala.jpeg",
+    "url": "https://pan-wala.vercel.app/"
+  },
+  {
+    "id": "bus-seva",
+    "name": "Bus Seva",
+    "image": "/bus-seva.jpeg",
+    "url": "https://bus-seva.netlify.app/"
+  },
+  {
+    "id": "baapkiroad",
+    "name": "Baap Ki Road",
+    "image": "/baapkiroad.jpeg",
+    "url": "https://baapkiroad.vercel.app/"
+  },
+  {
+    "id": "anujlab",
+    "name": "Anuj Lab",
+    "image": "/anujlab.jpeg",
+    "url": "https://anujlab.com/bus-driver-playlist"
+  },
+  {
+    "id": "autowala",
+    "name": "Autowala",
+    "image": "/autowala.jpeg",
+    "url": "https://autowala-playlist.netlify.app/"
+  },
+  {
+    "id": "deluxe-saloon",
+    "name": "Deluxe Saloon",
+    "image": "/deluxe-saloon.jpeg",
+    "url": "https://saloon.wtf/"
+  },
+  {
+    "id": "bus-driver",
+    "name": "Bus Driver",
+    "image": "/bus-driver.jpeg",
+    "url": "https://busdriver.wtf/"
+  },
+  {
+    "id": "bihari-majdoor",
+    "name": "Bihari Majdoor",
+    "image": "/bihari-majdoor.jpeg",
     "url": "https://majdooor.vercel.app/"
   },
   {
     "id": "bhojpuriya",
     "name": "Bhojpuriya",
-    "image": "/bhojpuri.jpeg",
+    "image": "/bhojpuria.jpeg",
     "url": "https://bhojpuriya.pages.dev/"
   },
   {
-    "id": "horn-ok-please",
-    "name": "Horn OK Please",
-    "image": "/truck.jpeg",
-    "url": "https://hornokplease.xyz/"
+    "id": "90s-nostalgia",
+    "name": "90s Nostalgia",
+    "image": "/90s.jpeg",
+    "url": "https://90s-nostalgiaindia.netlify.app/rain"
   },
   {
-    "id": "bus-driver",
-    "name": "Bus Driver",
-    "image": "/busdriver.jpeg",
-    "url": "https://busdriver.wtf/"
+    "id": "deluxe-bus",
+    "name": "Deluxe Bus",
+    "image": "/deliuxetech.jpeg",
+    "url": "https://www.deluxebus.tech/"
   },
   {
-    "id": "saloon",
-    "name": "Saloon",
-    "image": "/saloon.jpeg",
-    "url": "https://saloon.wtf/"
+    "id": "naacho",
+    "name": "Naacho",
+    "image": "/nachoyaar.jpeg",
+    "url": "https://naacho.xyz/"
   }
+  
 ]
