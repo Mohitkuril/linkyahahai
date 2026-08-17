@@ -1,5 +1,59 @@
 [
   {
+    "id": "bakwas-band-kar",
+    "name": "Bakwas Band Kar",
+    "image": "/bakwasbandkar..png",
+    "url": "https://bakwasbandkar.vercel.app/"
+  },
+  {
+    "id": "honey-singh",
+    "name": "Honey Singh",
+    "image": "/honeysingh.png",
+    "url": "https://honeysing.vercel.app/"
+  },
+  {
+    "id": "haryanvi",
+    "name": "Haryanvi",
+    "image": "/haryanvi.png",
+    "url": "https://haryanvi.hostlegio.com/"
+  },
+  {
+    "id": "autowala",
+    "name": "Autowala",
+    "image": "/autowale.png",
+    "url": "https://autowala-playlist.netlify.app/"
+  },
+  {
+    "id": "power-star-radio",
+    "name": "Power Star Radio",
+    "image": "/powerstar.png",
+    "url": "https://www.powerstarradio.xyz/"
+  },
+  {
+    "id": "90s-boyz",
+    "name": "90s Boyz",
+    "image": "/desiboys.png",
+    "url": "https://90sboyz.fun/"
+  },
+  {
+    "id": "nfak-mehfil",
+    "name": "NFAK Mehfil",
+    "image": "/nfak.jpeg",
+    "url": "https://nfakmehfil.vercel.app/"
+  },
+  {
+    "id": "bhojpuri-radio",
+    "name": "Bhojpuri Radio",
+    "image": "/bohojpuriradio.jpeg",
+    "url": "https://bhojpuri-radio.vercel.app/"
+  },
+  {
+    "id": "disco-deewane",
+    "name": "Disco Deewane",
+    "image": "/discodewane.jpeg",
+    "url": "https://disco-deewane.fun/"
+  },
+  {
     "id": "2009-vibes",
     "name": "2009 Vibes",
     "image": "/2009-vibes.jpeg",
@@ -42,12 +96,6 @@
     "url": "https://anujlab.com/bus-driver-playlist"
   },
   {
-    "id": "autowala",
-    "name": "Autowala",
-    "image": "/autowala.jpeg",
-    "url": "https://autowala-playlist.netlify.app/"
-  },
-  {
     "id": "deluxe-saloon",
     "name": "Deluxe Saloon",
     "image": "/deluxe-saloon.jpeg",
@@ -88,6 +136,17 @@
     "name": "Naacho",
     "image": "/nachoyaar.jpeg",
     "url": "https://naacho.xyz/"
+  },
+  {
+    "id": "tapri-chai",
+    "name": "Tapri Chai",
+    "image": "/taprifm.png",
+    "url": "https://taprichai.merakida.com/"
+  },
+  {
+    "id": "horn-ok-please",
+    "name": "Horn OK Please",
+    "image": "/truck.png",
+    "url": "https://hornokplease.xyz/"
   }
-  
 ]
